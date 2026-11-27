@@ -20,7 +20,7 @@ text adventures, and the work behind [newzork.ai](https://newzork.ai).
 
 | Course | Term | Title | In this repo |
 | --- | --- | --- | --- |
-| [CSCI 513.01W](CSCI-513) | Fall 2026 | Python Programming for AI | Assignments 2–3 |
+| [CSCI 513.01W](CSCI-513) | Fall 2026 | Python Programming for AI | Assignments 2–7, final project (in progress) |
 
 More courses get added here as I take them.
 
@@ -33,9 +33,11 @@ CSCI-513/
 ├── README.md          course overview, instructor, assignment index
 ├── Syllabus.pdf       the syllabus as distributed
 ├── AssignmentTwo/     one folder per assignment: the prompt PDF,
-└── AssignmentThree/   the source, and any data files it reads
+├── AssignmentThree/   the source (scripts or Jupyter notebooks),
+├── ...                and any data files it reads
+└── Project/           the final project: plan, notebook, and dataset
 ```
 
-Assignment folders keep the original prompt PDF alongside the code, so each one stands
-on its own. You can read what was asked and what was turned in without leaving the
-folder.
+Assignment folders keep the original prompt PDF alongside the code where one was
+handed out, so each one stands on its own. You can read what was asked and what was
+turned in without leaving the folder.
